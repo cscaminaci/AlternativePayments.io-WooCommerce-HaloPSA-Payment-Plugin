@@ -1,0 +1,311 @@
+{
+  "id": null,
+  "guid": null,
+  "name": "WooCommerce Payment API",
+  "module_id": 0,
+  "authorizationtype": 1,
+  "granttype": 0,
+  "client_id": "X-API-Key",
+  "username": "",
+  "tokenurl": "",
+  "headerprefix": "",
+  "algorithm": 0,
+  "headers_to_sign": [],
+  "bearername": "Bearer",
+  "bearerlocation": 0,
+  "resourcebaseurl": "https://www.yourwordpressurl.com/wp-json/external-payment/v1/",
+  "certificate_name": "",
+  "library_licence_name": "",
+  "major_version_number": 0,
+  "minor_version_number": 0,
+  "patch_version_number": 0,
+  "version_number": "0.0.0",
+  "note": "",
+  "safe_instances": 0,
+  "methods": [
+    {
+      "id": null,
+      "guid": "5cab5ffc-39b3-41d9-9240-76b5c152b9ca",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://www.yourwordpressurl.com/wp-json/external-payment/v1/",
+      "name": "Set Payment URL",
+      "full_name": null,
+      "resource": "https://www.yourwordpressurl.com/wp-json/external-payment/v1/",
+      "path": "set-payment-url",
+      "method": 1,
+      "authorizationtype": -1,
+      "requesttype": 1,
+      "responsetype": 0,
+      "requestbody": "{\r\n  \"order_id\": \"<<request^id!>>\",\r\n  \"payment_url\": \"<<payment_url!>>\"\r\n}",
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 1039,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1040,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1041,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1042,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1043,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1044,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1045,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1046,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1047,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1048,
+          "method_id": 47,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "headers": [
+        {
+          "id": 1049,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1050,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1051,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1052,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1053,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1054,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1055,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1056,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1057,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1058,
+          "method_id": 47,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "body_mappings": [
+        {
+          "id": 1059,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1060,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1061,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1062,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1063,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1064,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1065,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1066,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1067,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1068,
+          "method_id": 47,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "output_variables": [],
+      "access_control": [
+        {
+          "id": 1091,
+          "entity": "customintegrations",
+          "entity_id": 14,
+          "type": 0,
+          "agent_id": 3,
+          "user_id": 0,
+          "role_id": 0,
+          "team_id": 0,
+          "department_id": 0,
+          "level": 3,
+          "entity_text_id": ""
+        }
+      ],
+      "access_control_level": 3
+    }
+  ],
+  "api_access_type": 0,
+  "lookup_service_cert_name": "",
+  "access_control": null,
+  "access_control_level": 3
+}

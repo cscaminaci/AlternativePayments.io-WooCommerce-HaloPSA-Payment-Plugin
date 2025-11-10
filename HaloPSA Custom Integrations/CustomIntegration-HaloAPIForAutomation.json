@@ -1,0 +1,2458 @@
+{
+  "id": null,
+  "guid": null,
+  "name": "Halo API for Automation",
+  "module_id": 0,
+  "authorizationtype": 4,
+  "granttype": 0,
+  "client_id": "",
+  "username": "",
+  "tokenurl": "https://yourinstance.halopsa.com/auth/token",
+  "scope": "all",
+  "headername": "Authorization",
+  "headerprefix": "",
+  "algorithm": 0,
+  "headers_to_sign": [],
+  "bearername": "Bearer",
+  "bearerlocation": 0,
+  "resourcebaseurl": "https://yourinstance.halopsa.com/api",
+  "certificate_name": "",
+  "library_licence_name": "",
+  "major_version_number": 0,
+  "minor_version_number": 0,
+  "patch_version_number": 0,
+  "version_number": "4.2.0",
+  "note": "MSP Automator - Allows querying the Halo API from inside a custom integration runbook",
+  "authorized": false,
+  "safe_instances": 0,
+  "methods": [
+    {
+      "id": null,
+      "guid": "ffe6b5ef-76de-4c6e-86e1-a48692e7fa6a",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Client by ID",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/client",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 376,
+          "method_id": 27,
+          "type": 0,
+          "key": "search",
+          "value": "<<AlertCompanyName>>",
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 377,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 378,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 379,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 380,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 381,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 382,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 383,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 384,
+          "method_id": 27,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [
+        {
+          "id": 385,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 386,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 387,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 388,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 389,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 390,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 391,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 392,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 393,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 394,
+          "method_id": 27,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "body_mappings": [
+        {
+          "id": 395,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 396,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 397,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 398,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 399,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 400,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 401,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 402,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 403,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 404,
+          "method_id": 27,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "output_variables": [
+        {
+          "id": 405,
+          "method_id": 27,
+          "type": 3,
+          "data_type": 2,
+          "key": "ClientIDByName",
+          "value": "response^clients[0]^id",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 544,
+          "method_id": 27,
+          "type": 3,
+          "data_type": 2,
+          "key": "ClientNamebyID",
+          "value": "response^clients[0]^name",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "935e4858-8053-46c1-98d5-560cc8ac9f37",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Site by Client ID",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/client/<<ClientIDByName>>",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 406,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 407,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 408,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 409,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 410,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 411,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 412,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 413,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 414,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 415,
+          "method_id": 28,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [
+        {
+          "id": 416,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 417,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 418,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 419,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 420,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 421,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 422,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 423,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 424,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 425,
+          "method_id": 28,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "body_mappings": [
+        {
+          "id": 426,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 427,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 428,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 429,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 430,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 431,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 432,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 433,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 434,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 435,
+          "method_id": 28,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "output_variables": [
+        {
+          "id": 436,
+          "method_id": 28,
+          "type": 3,
+          "data_type": 2,
+          "key": "SiteIDByClientID",
+          "value": "response^main_site_id",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 437,
+          "method_id": 28,
+          "type": 3,
+          "data_type": 2,
+          "key": "SiteNameByClientID",
+          "value": "response^main_site_name",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "9adb2717-9c38-44c3-be61-301db3a4e19b",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Main Contact by Site ID",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/Users",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 438,
+          "method_id": 29,
+          "type": 0,
+          "key": "search",
+          "value": "General User",
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 439,
+          "method_id": 29,
+          "type": 0,
+          "key": "site_id",
+          "value": "<<SiteIDByClientID>>",
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 440,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 441,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 442,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 443,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 444,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 445,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 446,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 447,
+          "method_id": 29,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [],
+      "body_mappings": [],
+      "output_variables": [
+        {
+          "id": 448,
+          "method_id": 29,
+          "type": 3,
+          "data_type": 2,
+          "key": "ContactIDBySiteID",
+          "value": "response^users[0]^id",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 449,
+          "method_id": 29,
+          "type": 3,
+          "data_type": 2,
+          "key": "ContactNameBySiteID",
+          "value": "response^users[0]^name",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "1c1f93ed-82e6-413f-b75e-31a9f5a17bdb",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Contract ID by Client ID",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/client/<<ClientIDByName>>",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 450,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 451,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 452,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 453,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 454,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 455,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 456,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 457,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 458,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 459,
+          "method_id": 30,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [],
+      "body_mappings": [],
+      "output_variables": [
+        {
+          "id": 460,
+          "method_id": 30,
+          "type": 3,
+          "data_type": 2,
+          "key": "ContractIDByClientID",
+          "value": "response^contracttemplateid",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "c0091566-285e-4054-b06a-54ffa14ec44e",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Client by ID (Full Object)",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/client/<<ClientIDByName>>",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 461,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 462,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 463,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 464,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 465,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 466,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 467,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 468,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 469,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 470,
+          "method_id": 31,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [],
+      "body_mappings": [
+        {
+          "id": 471,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 472,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 473,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 474,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 475,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 476,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 477,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 478,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 479,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 480,
+          "method_id": 31,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "output_variables": [],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "1a1df359-58cd-44ae-9dbb-8fd8030789c4",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Get User by ID",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/users/<<EmailToLookup>>",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 481,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 482,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 483,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 484,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 485,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 486,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 487,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 488,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 489,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 490,
+          "method_id": 32,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [],
+      "body_mappings": [],
+      "output_variables": [
+        {
+          "id": 491,
+          "method_id": 32,
+          "type": 3,
+          "data_type": 2,
+          "key": "UserEmailToAdd",
+          "value": "response^emailaddress",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "799ae045-1687-4465-be6a-2d49b2c17d53",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Ticket by ID (Output Email CC List)",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/tickets/<<TicketID>>",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 492,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 493,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 494,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 495,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 496,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 497,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 498,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 499,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 500,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 501,
+          "method_id": 33,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [],
+      "body_mappings": [],
+      "output_variables": [
+        {
+          "id": 502,
+          "method_id": 33,
+          "type": 3,
+          "data_type": 2,
+          "key": "EmailCCListToAppend",
+          "value": "response^emailcclist",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "88108381-79eb-4b1a-ada9-1b00fc481a27",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Search User by Email or Name",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/users/",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 528,
+          "method_id": 35,
+          "type": 0,
+          "key": "search",
+          "value": "<<AlertUserEmail>>",
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 529,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 530,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 531,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 532,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 533,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 534,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 535,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 536,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        },
+        {
+          "id": 537,
+          "method_id": 35,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0
+        }
+      ],
+      "headers": [],
+      "body_mappings": [],
+      "output_variables": [
+        {
+          "id": 538,
+          "method_id": 35,
+          "type": 3,
+          "data_type": 3,
+          "key": "FoundUserID",
+          "value": "response^users[0]^id!",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "rule_id": 0
+        },
+        {
+          "id": 539,
+          "method_id": 35,
+          "type": 3,
+          "data_type": 2,
+          "key": "FoundUserSiteID",
+          "value": "response^users[0]^site_id_int!",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "rule_id": 0
+        },
+        {
+          "id": 540,
+          "method_id": 35,
+          "type": 3,
+          "data_type": 2,
+          "key": "FoundUserClientID",
+          "value": "response^users[0]^client_id!",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "rule_id": 0
+        },
+        {
+          "id": 541,
+          "method_id": 35,
+          "type": 3,
+          "data_type": 2,
+          "key": "FoundUserClientName",
+          "value": "response^users[0]^client_name",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "rule_id": 0
+        },
+        {
+          "id": 542,
+          "method_id": 35,
+          "type": 3,
+          "data_type": 2,
+          "key": "FoundUserSiteName",
+          "value": "response^users[0]^site_name",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "rule_id": 0
+        },
+        {
+          "id": 543,
+          "method_id": 35,
+          "type": 3,
+          "data_type": 2,
+          "key": "FoundUserName",
+          "value": "response^users[0]^name",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "rule_id": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "a9003b6f-6647-487b-8129-e157df67d7ff",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "POST - Update Action by ID",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/actions",
+      "method": 1,
+      "authorizationtype": -1,
+      "requesttype": 1,
+      "responsetype": 0,
+      "requestbody": "[\r\n{\r\n    \"ticket_id\": <<action^ticket_id>>,\r\n    \"id\": <<action^id>>,\r\n    \"customfield_436\": null,\r\n    \"customfields\": [\r\n        {\r\n            \"id\": 436,\r\n            \"value\": \"<<CallNoteBillingSummary!>>\"\r\n            \r\n        }\r\n    ]\r\n}\r\n]",
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 638,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 639,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 640,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 641,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 642,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 643,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 644,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 645,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 646,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 647,
+          "method_id": 39,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "headers": [
+        {
+          "id": 648,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 649,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 650,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 651,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 652,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 653,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 654,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 655,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 656,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 657,
+          "method_id": 39,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "body_mappings": [
+        {
+          "id": 658,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 659,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 660,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 661,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 662,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 663,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 664,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 665,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 666,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 667,
+          "method_id": 39,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "output_variables": [],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "7b9a1d1e-fd9f-4aa9-95c8-d9b3f4205e70",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "POST - Create Invoice B2B Pro Services",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/invoice",
+      "method": 1,
+      "authorizationtype": -1,
+      "requesttype": 1,
+      "responsetype": 0,
+      "requestbody": "[\r\n  {\r\n  \"client_id\": \"<<client_id!>>\",\r\n  \"invoice_date\": \"<<request^date_created!>>\",\r\n  \"paymentstatus\": -1,\r\n  \"amountpaid\": \"0.0\",\r\n  \"xero_status\": \"AUTHORISED\",\r\n  \"lines\": [\r\n    {\r\n      \"item_code\": \"4361\",\r\n      \"item_shortdescription\": \"B2B Professional Services - <<hours!>> Hour Block\",\r\n      \"item_longdescription\": \"B2B Professional Services - <<hours!>> Hour Block\",\r\n      \"nominal_code\": \"*B2B-ProfServices\",\r\n      \"qty_order\": \"1\",\r\n      \"unit_price\": \"<<amount!>>\",\r\n      \"net_amount\": \"<<amount!>>\",\r\n      \"tax_code\": \"50\",\r\n      \"item_tax_code\": \"50\",\r\n      \"total_price\": \"<<amount!>>\"\r\n    }\r\n  ]\r\n}\r\n]",
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 903,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 904,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 905,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 906,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 907,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 908,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 909,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 910,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 911,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 912,
+          "method_id": 45,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "headers": [
+        {
+          "id": 913,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 914,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 915,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 916,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 917,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 918,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 919,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 920,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 921,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 922,
+          "method_id": 45,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "body_mappings": [
+        {
+          "id": 923,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 924,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 925,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 926,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 927,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 928,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 929,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 930,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 931,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 932,
+          "method_id": 45,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "output_variables": [
+        {
+          "id": 933,
+          "method_id": 45,
+          "type": 3,
+          "data_type": 0,
+          "key": "InvoiceResponse",
+          "value": "response",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "positiontoadd": 1,
+          "rule_id": 0
+        },
+        {
+          "id": 961,
+          "method_id": 45,
+          "type": 3,
+          "data_type": 2,
+          "key": "APLink",
+          "value": "response^generic_online_invoice_payment_url",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "positiontoadd": 1,
+          "rule_id": 0
+        },
+        {
+          "id": 999,
+          "method_id": 45,
+          "type": 3,
+          "data_type": 3,
+          "key": "InvoiceID",
+          "value": "response^id",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "positiontoadd": 1,
+          "rule_id": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "8586fd11-c6fc-48fe-ad50-95eed0f45798",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Invoice by ID",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/invoice/<<InvoiceID>>",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 975,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 976,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 977,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 978,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 979,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 980,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 981,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 982,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 983,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 984,
+          "method_id": 46,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "headers": [],
+      "body_mappings": [],
+      "output_variables": [
+        {
+          "id": 985,
+          "method_id": 46,
+          "type": 3,
+          "data_type": 2,
+          "key": "APLinkRetry",
+          "value": "response^generic_online_invoice_payment_url",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "positiontoadd": 1,
+          "rule_id": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    },
+    {
+      "id": null,
+      "guid": "774b2dde-c42e-44c0-8705-e1e9e385e853",
+      "integration_id": null,
+      "integration_name": null,
+      "integration_baseurl": "https://yourinstance.halopsa.com/api",
+      "name": "GET - Search Client by Name",
+      "full_name": null,
+      "resource": "https://yourinstance.halopsa.com/api",
+      "path": "/client",
+      "method": 0,
+      "authorizationtype": -1,
+      "requesttype": 0,
+      "responsetype": 0,
+      "log_retention_policy_days": 30,
+      "uri_params": [
+        {
+          "id": 1075,
+          "method_id": 48,
+          "type": 0,
+          "key": "search",
+          "value": "<<client_name>>",
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1077,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1078,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1079,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1080,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1081,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1082,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1083,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1084,
+          "method_id": 48,
+          "type": 0,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "headers": [
+        {
+          "id": 1085,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1086,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1087,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1088,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1089,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1090,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1091,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1092,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1093,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1094,
+          "method_id": 48,
+          "type": 1,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "body_mappings": [
+        {
+          "id": 1095,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1096,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1097,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1098,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1099,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1100,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1101,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1102,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1103,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        },
+        {
+          "id": 1104,
+          "method_id": 48,
+          "type": 2,
+          "step_id": 0,
+          "step_name": "",
+          "rule_id": 0
+        }
+      ],
+      "output_variables": [
+        {
+          "id": 1105,
+          "method_id": 48,
+          "type": 3,
+          "data_type": 3,
+          "key": "clientid",
+          "value": "response^clients[0]^id",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "positiontoadd": 1,
+          "rule_id": 0
+        },
+        {
+          "id": 1106,
+          "method_id": 48,
+          "type": 3,
+          "data_type": 2,
+          "key": "clientname",
+          "value": "response^clients[0]^name",
+          "value_mappings": [],
+          "extra_process": 0,
+          "step_id": 0,
+          "step_name": "",
+          "mapping_type": 0,
+          "positiontoadd": 1,
+          "rule_id": 0
+        }
+      ],
+      "access_control": [],
+      "access_control_level": 3
+    }
+  ],
+  "api_access_type": 0,
+  "lookup_service_cert_name": "",
+  "access_control": null,
+  "access_control_level": 3
+}
